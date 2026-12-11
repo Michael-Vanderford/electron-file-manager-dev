@@ -1,3 +1,6 @@
+For anyone still interested in this project.
+I have moved it to [github.com/stxlogic/sfm](https://www.github.com/stxlogic/sfm)
+
 # SFM — Simple File Manager
 
 > A fast, keyboard-friendly file manager for Linux, built with Electron and native GIO bindings.
